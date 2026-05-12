@@ -90,10 +90,7 @@ def shuffle_and_split(df, train_ratio=0.8, random_state=42):
     return train_df, test_df
 
 
-def process_dataset(filename):
-    df, original_length = load_data(filename)
-    df, new_length = remove_invalid_rows(df)
+def process_dataset(df):
     df = encode_from_config(df)
     df = encode_categorical_columns(df)
-
-    return df, original_length, new_length
+    return df
