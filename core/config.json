@@ -1,0 +1,14 @@
+{
+    "cols-to-encode": {
+        "top-left": "board.json",
+        "top-mid": "board.json",
+        "top-right": "board.json",
+        "mid-left": "board.json",
+        "mid-mid": "board.json",
+        "mid-right": "board.json",
+        "bot-left": "board.json",
+        "bot-mid": "board.json",
+        "bot-right": "board.json",
+        "class": "target.json"
+    }
+}
